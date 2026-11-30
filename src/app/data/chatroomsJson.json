@@ -1694,5 +1694,15 @@
     "id": 64242623,
     "np": true,
     "assumeFaction": ["brickhouse"]
+  },
+  "Royal_Creates": {
+    "id": 109077501,
+    "np": true,
+    "assumeFaction": ["clowns"]
+  },
+  "ScratchRP": {
+    "id": 7086424,
+    "np": true,
+    "assumeFaction": ["police"]
   }
 }
