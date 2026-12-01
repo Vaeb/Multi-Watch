@@ -302,7 +302,7 @@
   "uhsnow": {
     "id": 7645377,
     "np": true,
-    "assumeFaction": ["police", "pawnaddicts", "collective"]
+    "assumeFaction": ["police", "pawnaddicts"]
   },
   "Saphirici": {
     "id": 2448474,
@@ -1265,8 +1265,7 @@
   },
   "NikkiRiot": {
     "id": 59177251,
-    "np": true,
-    "assumeFaction": ["police"]
+    "np": true
   },
   "nixety": {
     "id": 176338,
