@@ -1703,5 +1703,40 @@
     "id": 7086424,
     "np": true,
     "assumeFaction": ["police"]
+  },
+  "artbybaha": {
+    "id": 7135604,
+    "np": true,
+    "assumeFaction": ["pawnaddicts"]
+  },
+  "downbaddavo": {
+    "id": 1374571,
+    "np": true,
+    "assumeFaction": ["pawnaddicts", "collective"]
+  },
+  "jackhuddo": {
+    "id": 62408,
+    "np": true,
+    "assumeFaction": ["pawnaddicts", "collective"]
+  },
+  "nels11": {
+    "id": 594407,
+    "np": true,
+    "assumeFaction": ["hkpawn"]
+  },
+  "cronocat": {
+    "id": 74786191,
+    "np": true,
+    "assumeFaction": ["hkpawn"]
+  },
+  "novellusdea": {
+    "id": 1599537,
+    "np": true,
+    "assumeFaction": ["sinnerpawn", "casino"]
+  },
+  "AnnaMayMight": {
+    "id": 744543,
+    "np": true,
+    "assumeFaction": ["gruppe6"]
   }
 }
