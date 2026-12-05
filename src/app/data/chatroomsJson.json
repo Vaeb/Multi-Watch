@@ -1027,7 +1027,7 @@
   "NinjaJessica": {
     "id": 84208198,
     "np": true,
-    "assumeFaction": ["clowns", "doj"]
+    "assumeFaction": ["clowns"]
   },
   "Thio": {
     "id": 2477819,
@@ -1076,8 +1076,7 @@
   },
   "Hiickss": {
     "id": 23164785,
-    "np": true,
-    "assumeFaction": ["doj"]
+    "np": true
   },
   "itscaitlincarol": {
     "id": 65252269,
@@ -1092,7 +1091,7 @@
   "ms_star": {
     "id": 2898133,
     "np": true,
-    "assumeFaction": ["doj", "pawnaddicts", "collective"]
+    "assumeFaction": ["pawnaddicts", "collective"]
   },
   "Sun_Bae": {
     "id": 32681089,
@@ -1738,5 +1737,15 @@
     "id": 744543,
     "np": true,
     "assumeFaction": ["gruppe6"]
+  },
+  "aJimmyy": {
+    "id": 72993822,
+    "np": true,
+    "assumeFaction": ["oldcountry"]
+  },
+  "Mungo": {
+    "id": 142688721,
+    "np": true,
+    "assumeFaction": ["police"]
   }
 }
