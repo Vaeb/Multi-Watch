@@ -1027,7 +1027,7 @@
   "NinjaJessica": {
     "id": 84208198,
     "np": true,
-    "assumeFaction": ["clowns"]
+    "assumeFaction": ["clowns", "police"]
   },
   "Thio": {
     "id": 2477819,
