@@ -1611,7 +1611,7 @@
   "edenitoo": {
     "id": 62885385,
     "np": true,
-    "assumeFaction": ["polish"]
+    "assumeFaction": ["polish", "police"]
   },
   "Fahrenheit": {
     "id": 7790477,
@@ -1745,6 +1745,31 @@
   },
   "Mungo": {
     "id": 142688721,
+    "np": true,
+    "assumeFaction": ["police"]
+  },
+  "katecirrus": {
+    "id": 64916547,
+    "np": true,
+    "assumeFaction": ["6gang", "police"]
+  },
+  "ItsBaldlion": {
+    "id": 52278685,
+    "np": true,
+    "assumeFaction": ["6gang"]
+  },
+  "unmutedshow": {
+    "id": 1128856,
+    "np": true,
+    "assumeFaction": ["6gang"]
+  },
+  "ImJPV": {
+    "id": 3167323,
+    "np": true,
+    "assumeFaction": ["casino", "police"]
+  },
+  "Lt_Raven": {
+    "id": 2414473,
     "np": true,
     "assumeFaction": ["police"]
   }
