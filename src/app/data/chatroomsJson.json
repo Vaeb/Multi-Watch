@@ -357,7 +357,7 @@
   "ClaytonERP": {
     "id": 52715994,
     "np": true,
-    "assumeFaction": ["police", "gruppe6", "6gang", "casino"]
+    "assumeFaction": ["police", "6gang", "casino"]
   },
   "KylieBitkin": {
     "id": 2733273,
@@ -1770,6 +1770,16 @@
   },
   "Lt_Raven": {
     "id": 2414473,
+    "np": true,
+    "assumeFaction": ["police"]
+  },
+  "coolman2315": {
+    "id": 69347738,
+    "np": true,
+    "assumeFaction": ["police"]
+  },
+  "Jesameep": {
+    "id": 57359,
     "np": true,
     "assumeFaction": ["police"]
   }
