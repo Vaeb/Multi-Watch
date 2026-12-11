@@ -1751,7 +1751,7 @@
   "katecirrus": {
     "id": 64916547,
     "np": true,
-    "assumeFaction": ["6gang", "police"]
+    "assumeFaction": ["police"]
   },
   "ItsBaldlion": {
     "id": 52278685,
