@@ -1782,5 +1782,10 @@
     "id": 57359,
     "np": true,
     "assumeFaction": ["police"]
+  },
+  "ElfieAlliiee": {
+    "id": 67719515,
+    "np": true,
+    "assumeFaction": ["6gang"]
   }
 }
