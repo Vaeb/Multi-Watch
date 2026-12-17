@@ -68,12 +68,12 @@
   "SkiMaskDaniel": {
     "id": 2697388,
     "np": true,
-    "assumeFaction": ["hounds", "pawnaddicts"]
+    "assumeFaction": ["hounds", "pawnaddicts", "lotus"]
   },
   "IrishGT": {
     "id": 50840382,
     "np": true,
-    "assumeFaction": ["hounds", "police", "pawnaddicts"]
+    "assumeFaction": ["hounds", "police", "pawnaddicts", "lotus"]
   },
   "ChrisTombstone": {
     "id": 1874404,
@@ -103,12 +103,12 @@
   "heyimzed": {
     "id": 91168,
     "np": true,
-    "assumeFaction": ["admc", "sinnerpawn"]
+    "assumeFaction": ["admc", "sinnerpawn", "obsidian"]
   },
   "Barky": {
     "id": 4234650,
     "np": true,
-    "assumeFaction": ["admc", "sinnerpawn"]
+    "assumeFaction": ["admc", "sinnerpawn", "obsidian"]
   },
   "ItzDeanyy": {
     "id": 61283658,
@@ -126,7 +126,7 @@
   "Chatterbox": {
     "id": 2478088,
     "np": true,
-    "assumeFaction": ["burgershot", "clowns"]
+    "assumeFaction": ["clowns"]
   },
   "ksinz": {
     "id": 26600346,
@@ -211,7 +211,7 @@
   "Zixtah": {
     "id": 3494647,
     "np": true,
-    "assumeFaction": ["faceless"]
+    "assumeFaction": ["faceless", "lotus", "pawnaddicts"]
   },
   "DEFAC3D": {
     "id": 1187734,
@@ -315,7 +315,8 @@
   },
   "Sock22": {
     "id": 3054141,
-    "np": true
+    "np": true,
+    "assumeFaction": ["doj"]
   },
   "Deansocool": {
     "id": 5579351,
@@ -324,7 +325,8 @@
   },
   "Hurnani": {
     "id": 2848971,
-    "np": true
+    "np": true,
+    "assumeFaction": ["loslimones"]
   },
   "Myles_Away": {
     "id": 7863831,
@@ -347,7 +349,7 @@
   "leonarwho": {
     "id": 2417280,
     "np": true,
-    "assumeFaction": ["police", "pawnaddicts"]
+    "assumeFaction": ["police", "pawnaddicts", "lotus"]
   },
   "DougTheGiant": {
     "id": 129696,
@@ -367,12 +369,12 @@
   "GlitterGlock19": {
     "id": 2483677,
     "np": true,
-    "assumeFaction": ["police", "gruppe6"]
+    "assumeFaction": ["police"]
   },
   "kyle": {
     "id": 9975231,
     "np": true,
-    "assumeFaction": ["police", "slim", "doj"]
+    "assumeFaction": ["police", "slim", "doj", "6gang"]
   },
   "MDRAKOO": {
     "id": 62441136,
@@ -453,7 +455,7 @@
   "Rissabear": {
     "id": 50600228,
     "np": true,
-    "assumeFaction": ["besties", "collective"]
+    "assumeFaction": ["besties", "collective", "sinnerpawn"]
   },
   "poetic": {
     "id": 112330,
@@ -464,7 +466,7 @@
   "Manax": {
     "id": 21140232,
     "np": true,
-    "assumeFaction": ["besties", "6chambers"]
+    "assumeFaction": ["besties", "6chambers", "pawnaddicts"]
   },
   "omie": {
     "id": 89446,
@@ -525,7 +527,7 @@
   "Daisyks": {
     "id": 57646900,
     "np": true,
-    "assumeFaction": ["besties"]
+    "assumeFaction": ["besties", "pawnaddicts"]
   },
   "Jack": {
     "id": 65073,
@@ -593,7 +595,7 @@
   "RayC": {
     "id": 118956,
     "np": true,
-    "assumeFaction": ["habibis"],
+    "assumeFaction": ["habibis", "pawnaddicts"],
     "twitch": "Ray__C"
   },
   "qift": {
@@ -670,7 +672,7 @@
   "Nathankb": {
     "id": 63431167,
     "np": true,
-    "assumeFaction": ["hydragang", "police"],
+    "assumeFaction": ["hydragang", "police", "pawnaddicts"],
     "twitch": "nathankb_"
   },
   "moussy": {
@@ -696,12 +698,12 @@
   "chillypanda": {
     "id": 66320,
     "np": true,
-    "assumeFaction": ["hydragang"]
+    "assumeFaction": ["hydragang", "pawnaddicts"]
   },
   "Kemony": {
     "id": 2733117,
     "np": true,
-    "assumeFaction": ["hydragang", "burgershot"]
+    "assumeFaction": ["hydragang", "burgershot", "pawnaddicts"]
   },
   "ChasRP": {
     "id": 1346767,
@@ -761,7 +763,7 @@
   "novazfov": {
     "id": 118594,
     "np": true,
-    "assumeFaction": ["brickhouse", "brickbois"]
+    "assumeFaction": ["brickhouse"]
   },
   "Sayeed": {
     "id": 125993,
@@ -797,7 +799,7 @@
   "Cydrose": {
     "id": 2444543,
     "np": true,
-    "assumeFaction": ["pawnaddicts", "police", "casino"]
+    "assumeFaction": ["pawnaddicts", "police", "casino", "lotus"]
   },
   "DawnnnVT": {
     "id": 2627801,
@@ -817,7 +819,7 @@
   "KokoBananaMan": {
     "id": 6970425,
     "np": true,
-    "assumeFaction": ["pawnaddicts"]
+    "assumeFaction": ["pawnaddicts", "lotus"]
   },
   "Kripted": {
     "id": 95358,
@@ -827,7 +829,7 @@
   "mfWarlock": {
     "id": 1345063,
     "np": true,
-    "assumeFaction": ["pawnaddicts", "6chambers"]
+    "assumeFaction": ["pawnaddicts", "6chambers", "nest"]
   },
   "VanillaYoshee": {
     "id": 27351077,
@@ -847,12 +849,12 @@
   "6ixThree": {
     "id": 289188,
     "np": true,
-    "assumeFaction": ["hkpawn", "oldcountry"]
+    "assumeFaction": ["hkpawn", "oldcountry", "obsidian"]
   },
   "Dyoti": {
     "id": 2423614,
     "np": true,
-    "assumeFaction": ["hkpawn", "oldcountry", "police", "doj"]
+    "assumeFaction": ["hkpawn", "oldcountry", "police", "doj", "obsidian"]
   },
   "givemeuhminute": {
     "id": 2689154,
@@ -862,12 +864,12 @@
   "GrammTheGibbon": {
     "id": 68025119,
     "np": true,
-    "assumeFaction": ["hkpawn", "oldcountry", "gruppe6"]
+    "assumeFaction": ["hkpawn", "oldcountry", "gruppe6", "obsidian"]
   },
   "itsellecee": {
     "id": 71240543,
     "np": true,
-    "assumeFaction": ["hkpawn", "oldcountry"]
+    "assumeFaction": ["hkpawn", "oldcountry", "obsidian"]
   },
   "Jonthebroski": {
     "id": 1466999,
@@ -912,7 +914,7 @@
   "melodymaeee": {
     "id": 2831671,
     "np": true,
-    "assumeFaction": ["sinnerpawn", "casino"]
+    "assumeFaction": ["sinnerpawn", "casino", "lotus", "pawnaddicts"]
   },
   "Nottics": {
     "id": 7464668,
@@ -977,7 +979,7 @@
   "Nieuczesana": {
     "id": 59152267,
     "np": true,
-    "assumeFaction": ["polish", "gruppe6"]
+    "assumeFaction": ["gruppe6"]
   },
   "aikobliss": {
     "id": 76272,
@@ -992,7 +994,7 @@
   "kiwo": {
     "id": 500575,
     "np": true,
-    "assumeFaction": ["burgershot"]
+    "assumeFaction": ["burgershot", "gruppe6", "pawnaddicts"]
   },
   "Synced3D": {
     "id": 2481652,
@@ -1002,7 +1004,7 @@
   "bigbam": {
     "id": 1695907,
     "np": true,
-    "assumeFaction": ["doc", "clowns"]
+    "assumeFaction": ["clowns"]
   },
   "Bodocc": {
     "id": 100331092,
@@ -1047,12 +1049,12 @@
   "DocWizard": {
     "id": 1150081,
     "np": true,
-    "assumeFaction": ["doc", "doj"]
+    "assumeFaction": ["doc", "doj", "obsidian"]
   },
   "FrodoDachi": {
     "id": 64028754,
     "np": true,
-    "assumeFaction": ["doc", "police"]
+    "assumeFaction": ["police"]
   },
   "Traumz": {
     "id": 2670689,
@@ -1072,7 +1074,7 @@
   "eagleaye": {
     "id": 2479645,
     "np": true,
-    "assumeFaction": ["doj"]
+    "assumeFaction": ["doj", "lotus"]
   },
   "Hiickss": {
     "id": 23164785,
@@ -1081,12 +1083,12 @@
   "itscaitlincarol": {
     "id": 65252269,
     "np": true,
-    "assumeFaction": ["doj", "order"]
+    "assumeFaction": ["doj", "order", "sinnerpawn"]
   },
   "itsCrystalEyes": {
     "id": 23451833,
     "np": true,
-    "assumeFaction": ["doj", "order"]
+    "assumeFaction": ["doj", "order", "hkpawn"]
   },
   "ms_star": {
     "id": 2898133,
@@ -1096,7 +1098,7 @@
   "Sun_Bae": {
     "id": 32681089,
     "np": true,
-    "assumeFaction": ["doj"]
+    "assumeFaction": ["doj", "hkpawn"]
   },
   "Theobrosia": {
     "id": 15466903,
@@ -1111,7 +1113,7 @@
   "fragss": {
     "id": 52079079,
     "np": true,
-    "assumeFaction": ["gruppe6", "police"]
+    "assumeFaction": ["police"]
   },
   "25Daves": {
     "id": 49043432,
@@ -1135,12 +1137,12 @@
   "AustinBean": {
     "id": 100732,
     "np": true,
-    "assumeFaction": ["police", "pawnaddicts"]
+    "assumeFaction": ["police", "pawnaddicts", "lotus"]
   },
   "b-hoopla": {
     "id": 7636449,
     "np": true,
-    "assumeFaction": ["police"]
+    "assumeFaction": ["police", "bne"]
   },
   "BarbTheKiwi": {
     "id": 70232304,
@@ -1216,7 +1218,7 @@
   "illwac": {
     "id": 2317078,
     "np": true,
-    "assumeFaction": ["police"]
+    "assumeFaction": ["police", "doc"]
   },
   "iMaceinHD": {
     "id": 64677971,
@@ -1327,7 +1329,7 @@
   "Workszy": {
     "id": 6280990,
     "np": true,
-    "assumeFaction": ["police"]
+    "assumeFaction": ["police", "pawnaddicts"]
   },
   "wraiyf": {
     "id": 182403,
@@ -1337,7 +1339,7 @@
   "xth0rek": {
     "id": 7429012,
     "np": true,
-    "assumeFaction": ["police", "gruppe6", "polish"]
+    "assumeFaction": ["police", "gruppe6"]
   },
   "ZiggyJG": {
     "id": 2370426,
@@ -1362,7 +1364,7 @@
   "crocc": {
     "id": 7717007,
     "np": true,
-    "assumeFaction": ["hkpawn", "oldcountry", "casino"]
+    "assumeFaction": ["hkpawn", "oldcountry", "casino", "obsidian"]
   },
   "kiva": {
     "id": 71935026,
@@ -1377,12 +1379,12 @@
   "versa": {
     "id": 1390896,
     "np": true,
-    "assumeFaction": ["hkpawn", "oldcountry", "casino"]
+    "assumeFaction": ["hkpawn", "oldcountry", "casino", "obsidian"]
   },
   "kerazane": {
     "id": 20851470,
     "np": true,
-    "assumeFaction": ["sinnerpawn"]
+    "assumeFaction": ["sinnerpawn", "police"]
   },
   "natettvrp": {
     "id": 1246540,
@@ -1432,7 +1434,7 @@
   "hulzy": {
     "id": 1383167,
     "np": true,
-    "assumeFaction": ["hkpawn", "oldcountry"]
+    "assumeFaction": ["hkpawn", "oldcountry", "obsidian"]
   },
   "icky619": {
     "id": 7574402,
@@ -1457,7 +1459,7 @@
   "Pengwin": {
     "id": 98541,
     "np": true,
-    "assumeFaction": ["burgershot", "brickbois"]
+    "assumeFaction": ["burgershot", "brickbois", "brickhouse"]
   },
   "vertex84": {
     "id": 1276402,
@@ -1527,7 +1529,7 @@
   "Nitemare-Boba": {
     "id": 3829712,
     "np": true,
-    "assumeFaction": ["doc", "gruppe6"]
+    "assumeFaction": ["gruppe6"]
   },
   "Kaysan": {
     "id": 246956,
@@ -1544,7 +1546,8 @@
   },
   "dariqueen": {
     "id": 5691333,
-    "np": true
+    "np": true,
+    "assumeFaction": ["pawnaddicts"]
   },
   "EsfandTV": {
     "id": 58085886,
@@ -1606,12 +1609,12 @@
   "FavoriteVT": {
     "id": 7444151,
     "np": true,
-    "assumeFaction": ["doc", "gruppe6"]
+    "assumeFaction": ["doc", "gruppe6", "casino"]
   },
   "edenitoo": {
     "id": 62885385,
     "np": true,
-    "assumeFaction": ["polish", "police"]
+    "assumeFaction": ["police"]
   },
   "Fahrenheit": {
     "id": 7790477,
@@ -1636,7 +1639,7 @@
   "plashir": {
     "id": 76127106,
     "np": true,
-    "assumeFaction": ["oldcountry", "hkpawn"]
+    "assumeFaction": ["oldcountry", "hkpawn", "obsidian"]
   },
   "yaboidr3w": {
     "id": 7909118,
@@ -1706,7 +1709,7 @@
   "artbybaha": {
     "id": 7135604,
     "np": true,
-    "assumeFaction": ["pawnaddicts"]
+    "assumeFaction": ["pawnaddicts", "6gang"]
   },
   "downbaddavo": {
     "id": 1374571,
@@ -1741,17 +1744,17 @@
   "aJimmyy": {
     "id": 72993822,
     "np": true,
-    "assumeFaction": ["oldcountry"]
+    "assumeFaction": ["oldcountry", "hkpawn", "obsidian"]
   },
   "Mungo": {
     "id": 142688721,
     "np": true,
-    "assumeFaction": ["police"]
+    "assumeFaction": ["police", "degens"]
   },
   "katecirrus": {
     "id": 64916547,
     "np": true,
-    "assumeFaction": ["police"]
+    "assumeFaction": ["police", "6gang"]
   },
   "ItsBaldlion": {
     "id": 52278685,
@@ -1766,7 +1769,7 @@
   "ImJPV": {
     "id": 3167323,
     "np": true,
-    "assumeFaction": ["casino", "police"]
+    "assumeFaction": ["casino"]
   },
   "Lt_Raven": {
     "id": 2414473,
@@ -1787,5 +1790,115 @@
     "id": 67719515,
     "np": true,
     "assumeFaction": ["6gang"]
+  },
+  "SenorQ": {
+    "id": 8693931,
+    "np": true,
+    "assumeFaction": ["pawnaddicts"]
+  },
+  "Firthy00": {
+    "id": 117313535,
+    "np": true,
+    "assumeFaction": ["gruppe6", "pawnaddicts"]
+  },
+  "VirtualGemma": {
+    "id": 1504209,
+    "np": true,
+    "assumeFaction": ["pawnaddicts"]
+  },
+  "LilTranq": {
+    "id": 102714696,
+    "np": true,
+    "assumeFaction": ["pawnaddicts"]
+  },
+  "misaratae": {
+    "id": 1560045,
+    "np": true,
+    "assumeFaction": ["pawnaddicts"]
+  },
+  "joans": {
+    "id": 1147870,
+    "np": true,
+    "assumeFaction": ["sinnerpawn"]
+  },
+  "Dumpykdog": {
+    "id": 3701481,
+    "np": true,
+    "assumeFaction": ["brickhouse"]
+  },
+  "YoDarrell": {
+    "id": 25317095,
+    "np": true,
+    "assumeFaction": ["brickhouse"]
+  },
+  "simplynumi": {
+    "id": 50157852,
+    "np": true,
+    "assumeFaction": ["brickhouse"]
+  },
+  "clammy": {
+    "id": 113590,
+    "np": true,
+    "assumeFaction": ["6gang", "police"]
+  },
+  "lemon77": {
+    "id": 7437651,
+    "np": true,
+    "assumeFaction": ["6gang"]
+  },
+  "Enevun": {
+    "id": 3070359,
+    "np": true,
+    "assumeFaction": ["casino"]
+  },
+  "Bozo": {
+    "id": 2477796,
+    "np": true,
+    "assumeFaction": ["clowns"]
+  },
+  "NateKarama": {
+    "id": 1231140,
+    "np": true,
+    "assumeFaction": ["clowns"]
+  },
+  "JugsySiegel": {
+    "id": 1887299,
+    "np": true,
+    "assumeFaction": ["doc"]
+  },
+  "alexG2G": {
+    "id": 2372167,
+    "np": true,
+    "assumeFaction": ["doc"]
+  },
+  "sunstonefire": {
+    "id": 64412217,
+    "np": true,
+    "assumeFaction": ["doj", "order"]
+  },
+  "zaquelle": {
+    "id": 72460897,
+    "np": true,
+    "assumeFaction": ["police"]
+  },
+  "WithExtraSauce": {
+    "id": 1948373,
+    "np": true,
+    "assumeFaction": ["police"]
+  },
+  "THE_TRUTH_JGW": {
+    "id": 57988791,
+    "np": true,
+    "assumeFaction": ["police"]
+  },
+  "Townie": {
+    "id": 183366,
+    "np": true,
+    "assumeFaction": ["obsidian"]
+  },
+  "Cosmic_Chimp": {
+    "id": 39517077,
+    "np": true,
+    "assumeFaction": ["obsidian"]
   }
 }
