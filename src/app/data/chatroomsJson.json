@@ -221,7 +221,7 @@
   "JustKiku": {
     "id": 3307962,
     "np": true,
-    "assumeFaction": ["habibis"]
+    "assumeFaction": ["habibis", "pawnaddicts"]
   },
   "Txylorz": {
     "id": 63567,
@@ -1033,8 +1033,7 @@
   },
   "Thio": {
     "id": 2477819,
-    "np": true,
-    "assumeFaction": ["clowns"]
+    "np": true
   },
   "TotallyNotBelltower": {
     "id": 18864175,
@@ -1900,5 +1899,10 @@
     "id": 39517077,
     "np": true,
     "assumeFaction": ["obsidian"]
+  },
+  "Daveybe": {
+    "id": 68410024,
+    "np": true,
+    "assumeFaction": ["sonsofsandy"]
   }
 }
