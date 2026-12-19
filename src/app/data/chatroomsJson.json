@@ -703,7 +703,7 @@
   "Kemony": {
     "id": 2733117,
     "np": true,
-    "assumeFaction": ["hydragang", "burgershot", "pawnaddicts"]
+    "assumeFaction": ["hydragang", "burgershot", "pawnaddicts", "collective"]
   },
   "ChasRP": {
     "id": 1346767,
@@ -829,7 +829,7 @@
   "mfWarlock": {
     "id": 1345063,
     "np": true,
-    "assumeFaction": ["pawnaddicts", "6chambers", "nest"]
+    "assumeFaction": ["pawnaddicts", "6chambers"]
   },
   "VanillaYoshee": {
     "id": 27351077,
@@ -1221,7 +1221,8 @@
   },
   "iMaceinHD": {
     "id": 64677971,
-    "np": true
+    "np": true,
+    "assumeFaction": ["collective"]
   },
   "Kaaleesi": {
     "id": 2334654,
@@ -1448,7 +1449,7 @@
   "rexs": {
     "id": 82082,
     "np": true,
-    "assumeFaction": ["police"]
+    "assumeFaction": ["police", "collective"]
   },
   "vawwn": {
     "id": 1132419,
@@ -1908,5 +1909,10 @@
   "neutreN": {
     "id": 1035961,
     "np": true
+  },
+  "AJayyp": {
+    "id": 1933700,
+    "np": true,
+    "assumeFaction": ["collective"]
   }
 }
