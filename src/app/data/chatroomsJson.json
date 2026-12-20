@@ -1178,8 +1178,7 @@
   },
   "d00dskoot": {
     "id": 2267824,
-    "np": true,
-    "assumeFaction": ["police"]
+    "np": true
   },
   "Falloftheseason": {
     "id": 74408100,
@@ -1914,5 +1913,15 @@
     "id": 1933700,
     "np": true,
     "assumeFaction": ["collective"]
+  },
+  "CloakRP": {
+    "id": 2729733,
+    "np": true,
+    "assumeFaction": ["doj", "police"]
+  },
+  "Hauce011": {
+    "id": 7806582,
+    "np": true,
+    "assumeFaction": ["gruppe6", "police"]
   }
 }
