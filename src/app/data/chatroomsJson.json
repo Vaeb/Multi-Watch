@@ -1882,8 +1882,7 @@
   },
   "WithExtraSauce": {
     "id": 1948373,
-    "np": true,
-    "assumeFaction": ["police"]
+    "np": true
   },
   "THE_TRUTH_JGW": {
     "id": 57988791,
@@ -1923,5 +1922,15 @@
     "id": 7806582,
     "np": true,
     "assumeFaction": ["gruppe6", "police"]
+  },
+  "hol_stream": {
+    "id": 75206560,
+    "np": true,
+    "assumeFaction": ["casino", "doc", "slim"]
+  },
+  "ohhhmanitsdan": {
+    "id": 75930513,
+    "np": true,
+    "assumeFaction": ["gruppe6"]
   }
 }
