@@ -1141,7 +1141,7 @@
   "b-hoopla": {
     "id": 7636449,
     "np": true,
-    "assumeFaction": ["police", "bne"]
+    "assumeFaction": ["police", "bne", "brickhouse"]
   },
   "BarbTheKiwi": {
     "id": 70232304,
@@ -1353,7 +1353,7 @@
   "kataudeo": {
     "id": 80376429,
     "np": true,
-    "assumeFaction": ["order"]
+    "assumeFaction": ["order", "gruppe6"]
   },
   "Oyamec": {
     "id": 4080193,
@@ -1932,5 +1932,10 @@
     "id": 75930513,
     "np": true,
     "assumeFaction": ["gruppe6"]
+  },
+  "SINCLVIR": {
+    "id": 7327698,
+    "np": true,
+    "assumeFaction": ["hkpawn", "oldcountry"]
   }
 }
