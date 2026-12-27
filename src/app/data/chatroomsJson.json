@@ -1937,5 +1937,9 @@
     "id": 7327698,
     "np": true,
     "assumeFaction": ["hkpawn", "oldcountry"]
+  },
+  "Aliythia": {
+    "id": 117174,
+    "np": true
   }
 }
