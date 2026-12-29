@@ -1941,5 +1941,10 @@
   "Aliythia": {
     "id": 117174,
     "np": true
+  },
+  "cazey": {
+    "id": 68819,
+    "np": true,
+    "assumeFaction": ["police"]
   }
 }
