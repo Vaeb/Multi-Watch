@@ -1182,8 +1182,7 @@
   },
   "Falloftheseason": {
     "id": 74408100,
-    "np": true,
-    "assumeFaction": ["police"]
+    "np": true
   },
   "FoFoPlays": {
     "id": 1690150,
