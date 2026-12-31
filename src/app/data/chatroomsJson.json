@@ -150,7 +150,7 @@
   "Harry": {
     "id": 1218150,
     "np": true,
-    "assumeFaction": ["degens", "brickhouse"]
+    "assumeFaction": ["degens", "brickhouse", "police"]
   },
   "tjnv": {
     "id": 63701083,
@@ -698,7 +698,7 @@
   "chillypanda": {
     "id": 66320,
     "np": true,
-    "assumeFaction": ["hydragang", "pawnaddicts"]
+    "assumeFaction": ["hydragang", "pawnaddicts", "6chambers"]
   },
   "Kemony": {
     "id": 2733117,
